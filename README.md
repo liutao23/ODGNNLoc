@@ -6,6 +6,7 @@
 
 [![Paper](https://img.shields.io/badge/Paper-CJA%202026-blue)](https://doi.org/10.1016/j.cja.2026.104451)
 [![Dataset](https://img.shields.io/badge/Dataset-IRVL328-orange)](#dataset)
+[![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-IR--VL328-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/happyPHD/IR-VL328)
 [![Code](https://img.shields.io/badge/Code-Partially%20Released-lightgrey)](#code-availability)
 
 ---
@@ -77,6 +78,16 @@ so that existing codebases can be easily adapted.
 
 ### Download
 
+#### Hugging Face (Dataset)
+
+- **Dataset:** [happyPHD/IR-VL328](https://huggingface.co/datasets/happyPHD/IR-VL328)
+- Download the original dataset files using the Hugging Face CLI:
+
+```bash
+pip install -U huggingface_hub
+hf download happyPHD/IR-VL328 --repo-type dataset --local-dir ./IRVL328
+```
+
 #### Baidu Netdisk (Dataset)
 
 - **Link:** <https://pan.baidu.com/s/1yarjck2JBaXJ7s3nDZaITw?pwd=52bj>
@@ -92,8 +103,6 @@ Pretrained models for object detection / graph matching modules.
 #### Google Drive (Dataset)
 
 - **Link:** <https://drive.google.com/file/d/1okFeWJIuZ49TnkZkkoOYTOl_b0THwUdc/view?usp=sharing>
-#### Hugface(Dataset)
--**link:**https://huggingface.co/datasets/happyPHD/IR-VL328
 
 ### Directory Structure
 
@@ -239,6 +248,16 @@ Email: liutao23@njust.edu.cn
 以方便社区直接复用现有检索框架和评测脚本。
 
 ### 下载地址
+
+#### Hugging Face（数据集）
+
+- **下载地址：** [happyPHD/IR-VL328](https://huggingface.co/datasets/happyPHD/IR-VL328)
+- 可使用 Hugging Face CLI 下载原始数据集文件：
+
+```bash
+pip install -U huggingface_hub
+hf download happyPHD/IR-VL328 --repo-type dataset --local-dir ./IRVL328
+```
 
 #### 百度网盘（数据集）
 
